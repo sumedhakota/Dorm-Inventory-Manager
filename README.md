@@ -28,6 +28,35 @@ inventory information from a text file. The user is then prompted to choose an o
 - Tools: VS Code, Terminal, GitHub
 - Data Storage: Text file
 
+## Installation and Running Instructions
+First, make sure Java is installed on your computer. Use these instructions: https://www.oracle.com/java/technologies/downloads/
+1. Clone the repository from GitHub
+2. Open the project folder (Dorm-Inventory-Manager) and go to the src folder.
+```bash
+cd Dorm-Inventory-Manager/src
+```
+3. Compile the Java files using the command:
+```bash
+javac Item.java Inventory.java Main.java
+```
+4. Run the program using the command:
+```bash
+java Main
+```
+
+## Example Run
+**Input:**
+1
+Name: Robe
+Category: Bathroom
+Location: Closet
+Quantity: 1
+
+**Output:**
+Name: Robe - Category: Bathroom - Location: Closet - Quantity: 1
+
+
+
 ## Future Plans
 - [x] add items with name, category, location, and quantity
 - [x] remove items from inventory

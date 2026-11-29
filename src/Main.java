@@ -29,11 +29,24 @@ public class Main {
                 System.out.println("Enter the name of the item:");
                 String itemName = input.nextLine();
 
+                if(itemName.trim().isEmpty()) {
+                    System.out.println("You must enter input. Please try again!");
+                    continue;
+                }
+
                 System.out.println("Enter the category of the item:");
                 String itemCat = input.nextLine();
+                if(itemCat.trim().isEmpty()) {
+                    System.out.println("You must enter input. Please try again!");
+                    continue;
+                }
 
                 System.out.println("Enter the location of the item:");
                 String itemLoc = input.nextLine();
+                if(itemLoc.trim().isEmpty()) {
+                    System.out.println("You must enter input. Please try again!");
+                    continue;
+                }
 
                 System.out.println("Enter the quantity of the item:");
                 String num = input.nextLine();
@@ -64,6 +77,11 @@ public class Main {
                 System.out.println("Which item would you like to remove? Enter the name:");
                 String name = input.nextLine();
 
+                if(name.trim().isEmpty()) {
+                    System.out.println("You must enter input. Please try again!");
+                    continue;
+                }
+
                 Item item = inventory.searchItem(name);
 
                 if(item!=null) {
@@ -77,6 +95,11 @@ public class Main {
             } else if (choice.equals("4")) {
                 System.out.println("Which item would you like to search for? Enter the name:");
                 String name = input.nextLine();
+
+                if(name.trim().isEmpty()) {
+                    System.out.println("You must enter input. Please try again!");
+                    continue;
+                }
 
                 Item item = inventory.searchItem(name);
 

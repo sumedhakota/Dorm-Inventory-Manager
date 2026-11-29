@@ -29,6 +29,7 @@ public class Main {
                 System.out.println("Enter the name of the item:");
                 String itemName = input.nextLine();
 
+                // trim() makes sure that users don't enter only spaces as a name or input value
                 if(itemName.trim().isEmpty()) {
                     System.out.println("You must enter input. Please try again!");
                     continue;
@@ -52,6 +53,7 @@ public class Main {
                 String num = input.nextLine();
                 int itemQuan=0;
 
+                // to make sure that all quantities entered are positive whole numbers and invalid entries get an Exception thrown
                 try{
                     itemQuan = Integer.parseInt(num);
                     

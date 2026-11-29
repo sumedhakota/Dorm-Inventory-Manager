@@ -31,6 +31,7 @@ public class Inventory {
    
     }
 
+    //ignores capitalization so that users don't need to match the exact name while searching
     public Item searchItem(String name) {
         for (Item item : items) {
             if (item.getName().equalsIgnoreCase(name)) {
@@ -41,6 +42,7 @@ public class Inventory {
         return null;
     }
 
+    //saves information to a text file so items are saved between different runs of the program 
     public void saveInventory() {
         try{
 
@@ -59,6 +61,7 @@ public class Inventory {
         }
     }
 
+    //loads the previously saved items when the program starts so that users can continue their inventory from where they left off
     public void loadInventory() {
         try{
             BufferedReader br = new BufferedReader(new FileReader("inventory.txt"));

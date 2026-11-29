@@ -46,7 +46,9 @@ java Main
 
 ## Example Run
 **Input:**
+
 1
+
 Name: Robe
 
 Category: Bathroom

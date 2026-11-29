@@ -31,6 +31,9 @@ inventory information from a text file. The user is then prompted to choose an o
 ## Installation and Running Instructions
 First, make sure Java is installed on your computer. Use these instructions: https://www.oracle.com/java/technologies/downloads/
 1. Clone the repository from GitHub
+```bash
+git clone https://github.com/sumedhakota/Dorm-Inventory-Manager.git
+```
 2. Open the project folder (Dorm-Inventory-Manager) and go to the src folder.
 ```bash
 cd Dorm-Inventory-Manager/src
@@ -69,9 +72,9 @@ Name: Robe - Category: Bathroom - Location: Closet - Quantity: 1
 - [x] search for specific items
 - [x] save and load inventory
 - [x] track quantity of each item
-- [] create shopping list
-- [] track item prices
-- [] sort items by category
+- [ ] create shopping list
+- [ ] track item prices
+- [ ] sort items by category
 
 
  

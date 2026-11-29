@@ -18,6 +18,9 @@ where different items are stored. This program will help organize that.
 When the program starts, it loads previously saved
 inventory information from a text file. The user is then prompted to choose an option from the menu that consists of choices that add, view, remove, or search for items. Each item includes a name, category, location, and quantity. The menu continues to appear until the user presses the option to exit. When exiting, the program saves all the inventory information to a text file so that it can be accessed the next time the program is run.
 
+## System Diagram
+![Diagram of the Dorm Inventory Manager](SystemDiagram.png)
+
 
 ## Tech Stack
 - Language: Java

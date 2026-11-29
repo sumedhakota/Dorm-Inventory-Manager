@@ -48,8 +48,11 @@ java Main
 **Input:**
 1
 Name: Robe
+
 Category: Bathroom
+
 Location: Closet
+
 Quantity: 1
 
 **Output:**

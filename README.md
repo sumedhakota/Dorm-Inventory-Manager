@@ -76,7 +76,7 @@ Name: Robe - Category: Bathroom - Location: Closet - Quantity: 1
 - [ ] track item prices
 - [ ] sort items by category
 
-## Video Walkthrough
+## Demo
 [Dorm Inventory Manager Video Walkthrough](https://youtu.be/LkIGCMFCp5I)
  
 
